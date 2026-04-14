@@ -6,7 +6,7 @@ Sou apaixonado pela intersecção entre tecnologia e saúde. Atualmente, divido 
 
 ---
 
-## 🎓 Formação Acadêmica
+## 🚀 Sobre Mim
 
 - 🏥 Cursando o último ano de *Enfermagem* e *Desenvolvimento de Sistemas*.
 - 💻 Atualmente trabalhando em dois TCCs: um focado em *Segurança do Paciente via QR Code* e outro em *Influência das Plataformas Digitais no Bem-Estar Biopsicossocial de Crianças e Adolescentes*.
@@ -26,15 +26,6 @@ Sou apaixonado pela intersecção entre tecnologia e saúde. Atualmente, divido 
 ### Saúde & Pesquisa
 ![Enfermagem](https://img.shields.io/badge/Saúde-Nursing-green?style=for-the-badge&logo=google-health&logoColor=white)
 ![Metodologia Científica](https://img.shields.io/badge/Metodologia-Científica-blue?style=for-the-badge)
-
----
-
-## 📊 Estatísticas do GitHub
-
-<p align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gesielssantana&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gesielssantana&layout=compact&langs_count=7&theme=dracula"/>
-</p>
 
 ---
 
